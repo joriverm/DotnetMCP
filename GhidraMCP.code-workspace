@@ -1,0 +1,51 @@
+{
+    "folders": [
+        {
+            "name": "GhidraMCP",
+            "path": "."
+        }
+    ],
+    "settings": {
+        "dotnet.defaultSolution": "GhidraMCP.sln",
+        "files.exclude": {
+            "**/bin": true,
+            "**/obj": true
+        },
+        "mcp": {
+			"servers": {
+				"GhidraMCP": {
+					"url": "http://localhost:6124",
+					"type": "http"
+				}
+			},
+			"inputs": []
+		}
+    },
+    "launch": {
+        "version": "0.2.0",
+        "configurations": [
+            {
+                "name": "Launch GhidraMCP.API",
+                "type": "coreclr",
+                "request": "launch",
+                "preLaunchTask": "build",
+                "program": "dotnet",
+                "args": [
+                    "run",
+                    "--project",
+                    "GhidraMCP.API",
+                    "--no-build"
+                ],
+                "cwd": "${workspaceFolder}",
+                "console": "integratedTerminal",
+                "stopAtEntry": false
+            },
+            {
+                "name": "Attach to Process",
+                "type": "coreclr",
+                "request": "attach"
+            }
+        ],
+        "compounds": []
+    }
+}

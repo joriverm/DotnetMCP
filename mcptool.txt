@@ -1,0 +1,7 @@
+    [McpServerTool(Name = "Open_Calculator")]
+    [Description("Open the calculator for the user to use")] 
+    public Task OpenCalculator() 
+    { 
+        System.Diagnostics.Process.Start("gnome-calculator"); 
+        return Task.CompletedTask; 
+    }
